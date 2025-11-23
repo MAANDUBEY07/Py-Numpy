@@ -1,0 +1,37 @@
+# 1. Byte-compiled / temporary files
+__pycache__/
+*.pyc
+*$py.class # Jython
+*.pyo # Optimized bytecode
+
+# 2. Virtual Environments (Essential for your needs)
+# Standard names
+.venv/
+venv/
+env/
+# Custom names (based on your screenshot)
+Basic/
+Numpy/
+
+# 3. Build & Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+.tox/ # tox (test automation tool)
+.mypy_cache/ # Mypy (type checker)
+.pytest_cache/ # pytest (testing framework)
+htmlcov/ # coverage.py (test coverage reports)
+
+# 4. IDE and Editor Files (Essential for your needs)
+.vscode/
+.idea/ # PyCharm/IntelliJ IDE files
+
+# 5. OS and Metadata Files (Essential for your needs)
+.DS_Store # macOS
+Thumbs.db # Windows
+desktop.ini # Windows
+
+# 6. Jupyter Notebook & Data Files
+.ipynb_checkpoints/ # Jupyter temporary files
+*data*.* # Uncomment this line ONLY if you have large data files you don't want version-controlled
