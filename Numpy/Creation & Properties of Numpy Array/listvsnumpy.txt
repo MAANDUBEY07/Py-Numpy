@@ -1,0 +1,13 @@
+Similarities in list and numpy arrays
+
+Both the list and numpy array can store data
+both give us operation like slicing and indexing 
+they both are mutable (we can change data in them) 
+
+Difference between list and numpy array
+
+numpy requires explicit installation where the lists are in-built in python
+numpy array always contains homogeneous elements whereas list will always contain heterogeneous elements
+numpy array supports vector operation unlike lists
+
+

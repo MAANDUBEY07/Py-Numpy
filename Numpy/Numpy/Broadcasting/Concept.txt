@@ -1,0 +1,16 @@
+It is a concept in numpy where the library allows the different shape of arrays to used together in arithmetic operations
+
+in general , the arithmetic operations are typically carried out b/wn two arrays that share 
+same size,shape,dimension
+
+if there are variations in size,shape and dimension , some mathematical operation are premitted by
+broadcasting
+
+NUmpy will perform broadcasting , which we cant do explicity
+
+not every situation will lend by itself to broadcasting
+
+Rule-1 --> ensure the dimension of both arrays is same size , if they are different Numpy will adjust
+the adjustments involes padding the shape of the array with fewer dimension on the left side with 1's until
+both arrays have the same dimension.
+
