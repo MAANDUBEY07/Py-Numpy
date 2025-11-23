@@ -32,6 +32,13 @@ htmlcov/ # coverage.py (test coverage reports)
 Thumbs.db # Windows
 desktop.ini # Windows
 
+# ... (Sections 1-5 as they are)
+
 # 6. Jupyter Notebook & Data Files
 .ipynb_checkpoints/ # Jupyter temporary files
 *data*.* # Uncomment this line ONLY if you have large data files you don't want version-controlled
+
+# 7. Local Configuration and Logs (Recommended)
+*.log
+.env
+.envrc
